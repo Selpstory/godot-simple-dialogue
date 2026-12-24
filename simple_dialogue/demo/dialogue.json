@@ -1,0 +1,55 @@
+{
+  "start": {
+    "name": {
+      "en": "Guard",
+      "ru": "Страж"
+    },
+    "portrait": "res://demo/guard.svg",
+    "text": {
+      "en": "Halt! The toll is 10 gold.",
+      "ru": "Стой! Проход стоит 10 золотых."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "Pay",
+          "ru": "Заплатить"
+        },
+        "next": "paid",
+        "if": "gold >= 10"
+      },
+      {
+        "text": {
+          "en": "I have no money",
+          "ru": "У меня нет денег"
+        },
+        "next": "no"
+      }
+    ]
+  },
+  "paid": {
+    "name": {
+      "en": "Guard",
+      "ru": "Страж"
+    },
+    "portrait": "res://demo/guard.svg",
+    "text": {
+      "en": "You may pass.",
+      "ru": "Проходи."
+    },
+    "set": {
+      "paid": true
+    }
+  },
+  "no": {
+    "name": {
+      "en": "Guard",
+      "ru": "Страж"
+    },
+    "portrait": "res://demo/guard.svg",
+    "text": {
+      "en": "Then turn back.",
+      "ru": "Тогда поворачивай."
+    }
+  }
+}
