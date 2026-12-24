@@ -1,8 +1,0 @@
-config_version=5
-
-[application]
-config/name="Simple Dialogue Demo"
-run/main_scene="res://demo/demo.tscn"
-
-[editor_plugins]
-enabled=PackedStringArray("res://addons/simple_dialogue/plugin.cfg")
