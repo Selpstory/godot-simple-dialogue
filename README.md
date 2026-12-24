@@ -24,5 +24,7 @@ Fields: `name`, `text`, `next`, `portrait` (image path), `set` (variables to cha
 
 When exporting a game, add `*.json` to the non-resource export filter.
 
+![Demo](demo.gif)
+
 ## License
 MIT
