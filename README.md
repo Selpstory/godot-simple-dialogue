@@ -2,6 +2,8 @@
 
 Dialogues from JSON: typewriter effect, choices, translations, portraits, conditions.
 
+![Demo](demo.gif)
+
 ## Install
 Copy `addons/simple_dialogue` into your project, then enable it in Project Settings → Plugins.
 Or open this folder as a project and press F5 to see the demo.
@@ -23,8 +25,6 @@ Fields: `name`, `text`, `next`, `portrait` (image path), `set` (variables to cha
 - Use dialogue files you trust: conditions are evaluated as Godot expressions.
 
 When exporting a game, add `*.json` to the non-resource export filter.
-
-![Demo](demo.gif)
 
 ## License
 MIT
